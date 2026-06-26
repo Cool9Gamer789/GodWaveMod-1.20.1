@@ -43,7 +43,7 @@ Effects and flight are managed server-side on every player tick (`TickEvent.Play
 - Minecraft **1.20.1**
 - Forge
 
-## Requirements
+## Mod Download
 
-Link to download the mod: https://drive.google.com/drive/folders/1DZVKQe75dOgDi9y8Po57M5paa2Sh47VG?usp=sharing
+Link for download: https://drive.google.com/drive/folders/1DZVKQe75dOgDi9y8Po57M5paa2Sh47VG?usp=sharing
  
